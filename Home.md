@@ -16,16 +16,16 @@ This is a project developed for ECC and is forked from esxgx/easy-ecc. However, 
 
 ## Performance 
 
-[Performance](./Current-Performance.md)
+[Performance](https://github.com/w158rk/easy-ecc/wiki/bugs)
 
 ## Work 
 
-[Work](./work.md)
+[Work](https://github.com/w158rk/easy-ecc/wiki/bugs)
 
 ## Potential Bugs 
-[Potential Bugs](./bugs.md)
+[Potential Bugs](https://github.com/w158rk/easy-ecc/wiki/bugs)
 
 ## Todo Items 
 
-[Todo Items](./todos.md)
+[Todo Items](https://github.com/w158rk/easy-ecc/wiki/bugs)
 
