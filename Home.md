@@ -1,4 +1,4 @@
-This is a project developed for ECC and is forked from esxgx/easy-ecc. However, it is pretty different from the original project in terms of point arithmetic algorithms and cryptographical algorithms. 
+This is a project developed for ECC and is forked from esxgx/easy-ecc. However, it is pretty different from the original project in terms of point arithmetic algorithms and cryptographic algorithms. 
 
 # Current Functions 
 
@@ -14,14 +14,18 @@ This is a project developed for ECC and is forked from esxgx/easy-ecc. However, 
 * Compiler : GNU gcc version 7.4.0
 * No -O when compiling
 
-| operation | time consumption (ms) | notes | 
-| -- | -- | -- | 
-| encryption | 53 | use 2 scalar multiplications per call |
-| decryption | 27 | use 1 scalar multiplication per call |
-| make key | 26 | use 1 scalar multiplication per call |
+## Performance 
 
+[Performance](./Current-Performance.md)
 
-# Todos 
+## Work 
 
-* Signature and Verification 
-* MontGomery Ladder
+[Work](./work.md)
+
+## Potential Bugs 
+[Potential Bugs](./bugs.md)
+
+## Todo Items 
+
+[Todo Items](./todos.md)
+
